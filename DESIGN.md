@@ -1,0 +1,3 @@
+# Cycle Receipt design
+
+A graph engineer checks the cost of isolating a cyclic workflow. A drafting-sheet ring with a separate outside node is the signature, with curved directed edges and a finite packet walk. Warm ivory #f4f0e5, charcoal #30352f, moss #435b38, rust #9a3f29, muted gold #94630e. Georgia display and Verdana body are local, dependency-free choices. Asymmetric graph/receipt layout, compact controls, source-first export and progressively disclosed mathematics. No decorative metric cards or unexplained simulated traces. Root phases are not measured time. A finite walk illustrates only the authored cycle; no random-walk mixing claim. Static stepping and reduced-motion fallback. Saved study rows stay immutable; notes remain local.

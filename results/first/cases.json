@@ -1,0 +1,2246 @@
+[
+  {
+    "id": "C01",
+    "period": 2,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ]
+    ],
+    "volume": 32,
+    "phase": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ratio": 0.0,
+    "min_deletion": 0,
+    "deletion_ratio": 0.0,
+    "printed_upper": 0.0,
+    "uniform_upper": 0.0,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [],
+    "evaluations": 8
+  },
+  {
+    "id": "C02",
+    "period": 2,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 36,
+    "phase": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ratio": 0.1111111111111111,
+    "min_deletion": 2,
+    "deletion_ratio": 0.05555555555555555,
+    "printed_upper": 0.05555555555555555,
+    "uniform_upper": 0.1111111111111111,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 8
+  },
+  {
+    "id": "C03",
+    "period": 2,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ],
+    "volume": 34,
+    "phase": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ratio": 0.058823529411764705,
+    "min_deletion": 2,
+    "deletion_ratio": 0.058823529411764705,
+    "printed_upper": 0.029411764705882353,
+    "uniform_upper": 0.058823529411764705,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        1,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        1,
+        "boundary"
+      ]
+    ],
+    "evaluations": 8
+  },
+  {
+    "id": "C04",
+    "period": 2,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 38,
+    "phase": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ratio": 0.15789473684210525,
+    "min_deletion": 4,
+    "deletion_ratio": 0.10526315789473684,
+    "printed_upper": 0.07894736842105263,
+    "uniform_upper": 0.15789473684210525,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        1,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        1,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 8
+  },
+  {
+    "id": "C05",
+    "period": 2,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        0,
+        3
+      ]
+    ],
+    "volume": 38,
+    "phase": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ratio": 0.15789473684210525,
+    "min_deletion": 6,
+    "deletion_ratio": 0.15789473684210525,
+    "printed_upper": 0.07894736842105263,
+    "uniform_upper": 0.15789473684210525,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        3,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        3,
+        "boundary"
+      ]
+    ],
+    "evaluations": 8
+  },
+  {
+    "id": "C06",
+    "period": 2,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 42,
+    "phase": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "ratio": 0.23809523809523808,
+    "min_deletion": 8,
+    "deletion_ratio": 0.19047619047619047,
+    "printed_upper": 0.11904761904761904,
+    "uniform_upper": 0.23809523809523808,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        3,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        3,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 8
+  },
+  {
+    "id": "C07",
+    "period": 3,
+    "n": 4,
+    "support": [
+      0,
+      1,
+      2
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        4
+      ]
+    ],
+    "volume": 24,
+    "phase": [
+      0,
+      1,
+      2
+    ],
+    "ratio": 0.0,
+    "min_deletion": 0,
+    "deletion_ratio": 0.0,
+    "printed_upper": 0.0,
+    "uniform_upper": 0.0,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [],
+    "evaluations": 9
+  },
+  {
+    "id": "C08",
+    "period": 3,
+    "n": 4,
+    "support": [
+      0,
+      1,
+      2
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 28,
+    "phase": [
+      0,
+      1,
+      2
+    ],
+    "ratio": 0.12371791482634838,
+    "min_deletion": 2,
+    "deletion_ratio": 0.07142857142857142,
+    "printed_upper": 0.07142857142857144,
+    "uniform_upper": 0.12371791482634838,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 9
+  },
+  {
+    "id": "C09",
+    "period": 3,
+    "n": 4,
+    "support": [
+      0,
+      1,
+      2
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ]
+    ],
+    "volume": 26,
+    "phase": [
+      0,
+      1,
+      2
+    ],
+    "ratio": 0.07692307692307693,
+    "min_deletion": 2,
+    "deletion_ratio": 0.07692307692307693,
+    "printed_upper": 0.04441155916843276,
+    "uniform_upper": 0.07692307692307693,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        3,
+        1,
+        "boundary"
+      ],
+      [
+        3,
+        0,
+        1,
+        "boundary"
+      ]
+    ],
+    "evaluations": 9
+  },
+  {
+    "id": "C10",
+    "period": 3,
+    "n": 4,
+    "support": [
+      0,
+      1,
+      2
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 30,
+    "phase": [
+      0,
+      1,
+      2
+    ],
+    "ratio": 0.18213672050459181,
+    "min_deletion": 4,
+    "deletion_ratio": 0.13333333333333333,
+    "printed_upper": 0.10515668461264172,
+    "uniform_upper": 0.18213672050459181,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        3,
+        1,
+        "boundary"
+      ],
+      [
+        3,
+        0,
+        1,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 9
+  },
+  {
+    "id": "C11",
+    "period": 3,
+    "n": 4,
+    "support": [
+      0,
+      1,
+      2
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        3,
+        0,
+        3
+      ]
+    ],
+    "volume": 30,
+    "phase": [
+      0,
+      1,
+      2
+    ],
+    "ratio": 0.2,
+    "min_deletion": 6,
+    "deletion_ratio": 0.2,
+    "printed_upper": 0.11547005383792516,
+    "uniform_upper": 0.2,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        3,
+        3,
+        "boundary"
+      ],
+      [
+        3,
+        0,
+        3,
+        "boundary"
+      ]
+    ],
+    "evaluations": 9
+  },
+  {
+    "id": "C12",
+    "period": 3,
+    "n": 4,
+    "support": [
+      0,
+      1,
+      2
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 34,
+    "phase": [
+      0,
+      1,
+      2
+    ],
+    "ratio": 0.27835592985699276,
+    "min_deletion": 8,
+    "deletion_ratio": 0.23529411764705882,
+    "printed_upper": 0.16070887103346337,
+    "uniform_upper": 0.27835592985699276,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        3,
+        3,
+        "boundary"
+      ],
+      [
+        3,
+        0,
+        3,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 9
+  },
+  {
+    "id": "C13",
+    "period": 4,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ]
+    ],
+    "volume": 32,
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ratio": 0.0,
+    "min_deletion": 0,
+    "deletion_ratio": 0.0,
+    "printed_upper": 0.0,
+    "uniform_upper": 0.0,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [],
+    "evaluations": 64
+  },
+  {
+    "id": "C14",
+    "period": 4,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 36,
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ratio": 0.07856742013183861,
+    "min_deletion": 2,
+    "deletion_ratio": 0.05555555555555555,
+    "printed_upper": 0.05555555555555556,
+    "uniform_upper": 0.07856742013183861,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 64
+  },
+  {
+    "id": "C15",
+    "period": 4,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ],
+    "volume": 34,
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ratio": 0.058823529411764705,
+    "min_deletion": 2,
+    "deletion_ratio": 0.058823529411764705,
+    "printed_upper": 0.04159451654038515,
+    "uniform_upper": 0.058823529411764705,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        1,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        1,
+        "boundary"
+      ]
+    ],
+    "evaluations": 64
+  },
+  {
+    "id": "C16",
+    "period": 4,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 38,
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ratio": 0.12706387170384711,
+    "min_deletion": 4,
+    "deletion_ratio": 0.10526315789473684,
+    "printed_upper": 0.08984772532560778,
+    "uniform_upper": 0.12706387170384711,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        1,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        1,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 64
+  },
+  {
+    "id": "C17",
+    "period": 4,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        0,
+        3
+      ]
+    ],
+    "volume": 38,
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ratio": 0.15789473684210525,
+    "min_deletion": 6,
+    "deletion_ratio": 0.15789473684210525,
+    "printed_upper": 0.11164843913471803,
+    "uniform_upper": 0.15789473684210525,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        3,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        3,
+        "boundary"
+      ]
+    ],
+    "evaluations": 64
+  },
+  {
+    "id": "C18",
+    "period": 4,
+    "n": 5,
+    "support": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        3
+      ],
+      [
+        4,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 42,
+    "phase": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "ratio": 0.21020064582729023,
+    "min_deletion": 8,
+    "deletion_ratio": 0.19047619047619047,
+    "printed_upper": 0.1486343020742687,
+    "uniform_upper": 0.21020064582729023,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        4,
+        3,
+        "boundary"
+      ],
+      [
+        4,
+        0,
+        3,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 64
+  },
+  {
+    "id": "C19",
+    "period": 5,
+    "n": 6,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4
+      ]
+    ],
+    "volume": 40,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ratio": 0.0,
+    "min_deletion": 0,
+    "deletion_ratio": 0.0,
+    "printed_upper": 0.0,
+    "uniform_upper": 0.0,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [],
+    "evaluations": 625
+  },
+  {
+    "id": "C20",
+    "period": 5,
+    "n": 6,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 44,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ratio": 0.05343502293567937,
+    "min_deletion": 2,
+    "deletion_ratio": 0.045454545454545456,
+    "printed_upper": 0.04545454545454545,
+    "uniform_upper": 0.05343502293567937,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 625
+  },
+  {
+    "id": "C21",
+    "period": 5,
+    "n": 6,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        5,
+        0,
+        1
+      ]
+    ],
+    "volume": 42,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ratio": 0.047619047619047616,
+    "min_deletion": 2,
+    "deletion_ratio": 0.047619047619047616,
+    "printed_upper": 0.040507181350097135,
+    "uniform_upper": 0.047619047619047616,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        5,
+        1,
+        "boundary"
+      ],
+      [
+        5,
+        0,
+        1,
+        "boundary"
+      ]
+    ],
+    "evaluations": 625
+  },
+  {
+    "id": "C22",
+    "period": 5,
+    "n": 6,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        5,
+        1
+      ],
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 46,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ratio": 0.09459002193847592,
+    "min_deletion": 4,
+    "deletion_ratio": 0.08695652173913043,
+    "printed_upper": 0.08046307862400173,
+    "uniform_upper": 0.09459002193847592,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        5,
+        1,
+        "boundary"
+      ],
+      [
+        5,
+        0,
+        1,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 625
+  },
+  {
+    "id": "C23",
+    "period": 5,
+    "n": 6,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        5,
+        3
+      ],
+      [
+        5,
+        0,
+        3
+      ]
+    ],
+    "volume": 46,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ratio": 0.13043478260869565,
+    "min_deletion": 6,
+    "deletion_ratio": 0.13043478260869565,
+    "printed_upper": 0.11095445326330955,
+    "uniform_upper": 0.13043478260869565,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        5,
+        3,
+        "boundary"
+      ],
+      [
+        5,
+        0,
+        3,
+        "boundary"
+      ]
+    ],
+    "evaluations": 625
+  },
+  {
+    "id": "C24",
+    "period": 5,
+    "n": 6,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        5,
+        3
+      ],
+      [
+        5,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 50,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ratio": 0.16702282018339787,
+    "min_deletion": 8,
+    "deletion_ratio": 0.16,
+    "printed_upper": 0.1420780970022448,
+    "uniform_upper": 0.16702282018339787,
+    "printed_holds": false,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        5,
+        3,
+        "boundary"
+      ],
+      [
+        5,
+        0,
+        3,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 625
+  },
+  {
+    "id": "C25",
+    "period": 6,
+    "n": 7,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ]
+    ],
+    "volume": 48,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ratio": 0.0,
+    "min_deletion": 0,
+    "deletion_ratio": 0.0,
+    "printed_upper": 0.0,
+    "uniform_upper": 0.0,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [],
+    "evaluations": 7776
+  },
+  {
+    "id": "C26",
+    "period": 6,
+    "n": 7,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "boundary_weight": 0,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 52,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ratio": 0.03846153846153846,
+    "min_deletion": 2,
+    "deletion_ratio": 0.038461538461538464,
+    "printed_upper": 0.038461538461538464,
+    "uniform_upper": 0.038461538461538464,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 7776
+  },
+  {
+    "id": "C27",
+    "period": 6,
+    "n": 7,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        6,
+        0,
+        1
+      ]
+    ],
+    "volume": 50,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ratio": 0.04,
+    "min_deletion": 2,
+    "deletion_ratio": 0.04,
+    "printed_upper": 0.04000000000000001,
+    "uniform_upper": 0.04000000000000001,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        6,
+        1,
+        "boundary"
+      ],
+      [
+        6,
+        0,
+        1,
+        "boundary"
+      ]
+    ],
+    "evaluations": 7776
+  },
+  {
+    "id": "C28",
+    "period": 6,
+    "n": 7,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "boundary_weight": 1,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        1
+      ],
+      [
+        6,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 54,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ratio": 0.07407407407407407,
+    "min_deletion": 4,
+    "deletion_ratio": 0.07407407407407407,
+    "printed_upper": 0.07407407407407408,
+    "uniform_upper": 0.07407407407407408,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        6,
+        1,
+        "boundary"
+      ],
+      [
+        6,
+        0,
+        1,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 7776
+  },
+  {
+    "id": "C29",
+    "period": 6,
+    "n": 7,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 0,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        3
+      ],
+      [
+        6,
+        0,
+        3
+      ]
+    ],
+    "volume": 54,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ratio": 0.1111111111111111,
+    "min_deletion": 6,
+    "deletion_ratio": 0.1111111111111111,
+    "printed_upper": 0.11111111111111112,
+    "uniform_upper": 0.11111111111111112,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        6,
+        3,
+        "boundary"
+      ],
+      [
+        6,
+        0,
+        3,
+        "boundary"
+      ]
+    ],
+    "evaluations": 7776
+  },
+  {
+    "id": "C30",
+    "period": 6,
+    "n": 7,
+    "support": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "boundary_weight": 3,
+    "shortcut_weight": 2,
+    "edges": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4,
+        4
+      ],
+      [
+        4,
+        5,
+        4
+      ],
+      [
+        5,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        3
+      ],
+      [
+        6,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        2
+      ]
+    ],
+    "volume": 58,
+    "phase": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ratio": 0.13793103448275862,
+    "min_deletion": 8,
+    "deletion_ratio": 0.13793103448275862,
+    "printed_upper": 0.13793103448275865,
+    "uniform_upper": 0.13793103448275865,
+    "printed_holds": true,
+    "uniform_holds": true,
+    "receipt": [
+      [
+        0,
+        6,
+        3,
+        "boundary"
+      ],
+      [
+        6,
+        0,
+        3,
+        "boundary"
+      ],
+      [
+        0,
+        2,
+        2,
+        "internal"
+      ]
+    ],
+    "evaluations": 7776
+  }
+]
