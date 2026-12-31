@@ -4,9 +4,9 @@ A finite graph-editing diagnostic and interactive receipt desk related to Vadhan
 
 [Application](https://harsh23kashyap.github.io/cycle-receipt/) · [Paper](https://arxiv.org/abs/2607.11333v1) · [Findings](FINDINGS.md) · [Prospective protocol](PROTOCOL.md)
 
-Thirty authored examples, exhaustive collector plus independent edge-subset oracle. The printed proper-support deletion bound fails16 examples; boundary-aware accounting holds all30. This tests Proposition3.2's interpretation, not the paper's main spectral theorem. See FINDINGS for scope and a rational witness.
+Thirty authored examples, exhaustive collector plus independent edge-subset oracle. The printed proper-support deletion bound fails in 16 examples. Boundary-aware accounting holds in all 30. This tests Proposition 3.2's interpretation, not the paper's main spectral theorem. See FINDINGS for scope and a rational witness.
 
-Python3.12 or newer and Node24. No dependencies or model downloads.
+Python 3.12 or newer and Node 24. No dependencies or model downloads.
 
 ```sh
 python verify_release.py
