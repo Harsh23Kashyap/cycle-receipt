@@ -13,7 +13,15 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%2330352f%27/%3E%3Ccircle cx=%2713%27 cy=%2716%27 r=%278%27 fill=%27none%27 stroke=%27%23c1d0ac%27 stroke-width=%272%27/%3E%3Cpath d=%27M21 16h6%27 stroke=%27%23f0b39d%27 stroke-width=%272%27/%3E%3C/svg%3E"
     />
-  </head>
+  <style>
+@media (max-width: 500px) {
+  #controls fieldset { min-width: 0; max-width: 100%; }
+  #periods { flex-wrap: wrap; }
+  #controls label { min-width: 0; max-width: 100%; }
+  #controls select { max-width: 100%; overflow: clip; }
+}
+</style>
+</head>
   <body>
     <a class="skip" href="#bench">Skip to graph inspector</a>
     <header>
@@ -44,7 +52,7 @@
       </section>
       <section id="bench" tabindex="-1" aria-labelledby="bench-title">
         <div class="section-head">
-          <h2 id="bench-title">Follow the edges.</h2>
+          <h2 id="bench-title">Inspect the edges removed from this cycle.</h2>
           <p>Saved examples. No live model or measured workflow.</p>
         </div>
         <div id="error" role="alert" hidden>
@@ -134,7 +142,7 @@
                   <dd id="fixed"></dd>
                 </div>
               </dl>
-              <button id="export" class="action">Export this receipt</button>
+              <button id="export" class="action">Download the selected cycle receipt</button>
               <p id="export-status" role="status"></p>
             </div>
           </div>
